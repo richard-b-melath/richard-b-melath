@@ -1,24 +1,76 @@
-<h1 align="center">Hi 👋, I'm RICHARD B MELATH</h1>
-<h3 align="center">A passionate AI and web developer from India</h3>
+# Richard B. Melath
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=richard-b-melath&label=Profile%20views&color=0e75b6&style=flat" alt="richard-b-melath" /> </p>
+### AI Engineer · Data Science · Full-Stack Development
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=richard-b-melath" alt="richard-b-melath" /></a> </p>
+Building intelligent systems and meaningful software.
 
-- 🔭 I’m currently working on **AI ChatBot**
+I'm a software engineer and Master's student in Data Science at the **University of Trier, Germany**. I enjoy working at the intersection of artificial intelligence, software engineering, and product development.
 
-- 📫 How to reach me **richardbiju318@gmail.com**
+Currently exploring AI-powered applications, intelligent systems, and scalable software architectures.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/richardbmelath" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="richardbmelath" height="30" width="40" /></a>
+---
+
+### What I'm working on
+
+- Developing AI-powered products and intelligent applications.
+- Exploring LLMs, RAG pipelines, and multi-agent architectures.
+- Building scalable backend systems and modern web applications.
+- Turning ideas into functional software products.
+
+### Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-181818?style=flat-square&logo=python&logoColor=3776AB)
+![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-181818?style=flat-square&logo=typescript&logoColor=3178C6)
+![C](https://img.shields.io/badge/C-181818?style=flat-square&logo=c&logoColor=A8B9CC)
+![Java](https://img.shields.io/badge/Java-181818?style=flat-square&logo=openjdk&logoColor=ED8B00)
+
+**AI & Machine Learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-181818?style=flat-square&logo=pytorch&logoColor=EE4C2C)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-181818?style=flat-square&logo=tensorflow&logoColor=FF6F00)
+![LangChain](https://img.shields.io/badge/LangChain-181818?style=flat-square&logo=langchain&logoColor=1C8C64)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-181818?style=flat-square&logo=huggingface&logoColor=FFD21E)
+
+**Backend & Frontend**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-181818?style=flat-square&logo=fastapi&logoColor=009688)
+![React](https://img.shields.io/badge/React-181818?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-181818?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
+![HTML5](https://img.shields.io/badge/HTML5-181818?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-181818?style=flat-square&logo=css3&logoColor=1572B6)
+
+**Databases & Infrastructure**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-181818?style=flat-square&logo=mongodb&logoColor=47A248)
+![MySQL](https://img.shields.io/badge/MySQL-181818?style=flat-square&logo=mysql&logoColor=4479A1)
+![Docker](https://img.shields.io/badge/Docker-181818?style=flat-square&logo=docker&logoColor=2496ED)
+![Git](https://img.shields.io/badge/Git-181818?style=flat-square&logo=git&logoColor=F05032)
+
+---
+
+### GitHub Analytics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=richard-b-melath&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=9CA3AF&icon_color=8B5CF6&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=richard-b-melath&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=9CA3AF" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=richard-b-melath&hide_border=true&background=0D1117&ring=8B5CF6&fire=8B5CF6&currStreakLabel=FFFFFF&sideLabels=9CA3AF&dates=6B7280" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=richard-b-melath&show_icons=true&locale=en&layout=compact" alt="richard-b-melath" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=richard-b-melath&show_icons=true&locale=en" alt="richard-b-melath" /></p>
+### Let's Connect
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=richard-b-melath&" alt="richard-b-melath" /></p>
+Interested in AI, software engineering, startups, and interesting collaborations.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-181818?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/richardbmelath)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-181818?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:richardbiju318@gmail.com)
+
+<p align="center">
+  <sub>Building things that matter. One commit at a time.</sub>
+</p>

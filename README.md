@@ -141,18 +141,18 @@ My interests sit where applied AI meets product engineering:
 <!-- ============ GITHUB ANALYTICS ============ -->
 <h2 align="center">GitHub Analytics</h2>
 
-<p align="center">
+<!-- <p align="center">
   <img width="49%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=richard-b-melath&show_icons=true&hide_border=false&bg_color=080B12&border_color=1E293B&title_color=22D3EE&icon_color=2563EB&text_color=E5E7EB&border_radius=12" />
   <img width="49%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=richard-b-melath&layout=compact&hide_border=false&bg_color=080B12&border_color=1E293B&title_color=22D3EE&text_color=E5E7EB&border_radius=12" />
-</p>
+</p> -->
 
 <p align="center">
   <img width="98%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=richard-b-melath&hide_border=false&background=080B12&border=1E293B&stroke=1E293B&ring=22D3EE&fire=2563EB&currStreakNum=E5E7EB&sideNums=E5E7EB&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=94A3B8&border_radius=12" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img width="98%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=richard-b-melath&bg_color=080B12&color=22D3EE&line=2563EB&point=E5E7EB&area=true&area_color=2563EB&title_color=22D3EE&hide_border=true&radius=12" />
-</p>
+</p> -->
 
 <!-- ============ FOOTER ============ -->
 <img width="100%" height="2" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:080B12,50:22D3EE,100:080B12" />

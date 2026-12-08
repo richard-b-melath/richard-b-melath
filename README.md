@@ -127,13 +127,13 @@ My interests sit where applied AI meets product engineering:
 
 <table align="center">
   <tr>
-    <td width="50%" valign="top">
+    <!-- <td width="50%" valign="top">
       <b>Wandfox</b><br/>
       <sub>My independent brand for software products I am building.</sub>
-    </td>
+    </td> -->
     <td width="50%" valign="top">
       <b>Dotgen</b><br/>
-      <sub>A collaborative group venture, separate from Wandfox.</sub>
+      <sub>A collaborative group venture</sub>
     </td>
   </tr>
 </table>

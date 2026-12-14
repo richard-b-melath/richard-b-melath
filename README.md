@@ -28,7 +28,10 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=richard-b-melath&style=flat-square&color=2563EB&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img
+    src="https://komarev.com/ghpvc/?username=richard-b-melath&style=flat&color=22D3EE&label=visitors&labelColor=101827"
+    alt="Profile visitors"
+  />
 </p>
 
 ---
@@ -176,11 +179,30 @@ My interests include:
 ---
 
 <!-- CONTRIBUTION SNAKE -->
-<h2 align="center">Contribution Activity</h2>
+<p align="center">
+  <img
+    width="98%"
+    alt="GitHub Contribution Activity"
+    src="https://gitshine.com/graph?username=richard-b-melath&bg_color=080B12&color=22D3EE&line=2563EB&point=E5E7EB&area=true&hide_border=true&radius=12"
+  />
+</p>
 
 <p align="center">
-  <img alt="Contribution snake"
-    src="https://raw.githubusercontent.com/richard-b-melath/richard-b-melath/output/github-contribution-grid-snake-dark.svg"/>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/richard-b-melath/richard-b-melath/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/richard-b-melath/richard-b-melath/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/richard-b-melath/richard-b-melath/output/github-contribution-grid-snake.svg"
+      width="100%"
+    />
+  </picture>
 </p>
 
 ---

@@ -13,19 +13,12 @@
 </div>
 
 <p align="center">
-  <a href="https://richardbmelath.vercel.app">
-    <img src="https://img.shields.io/badge/PORTFOLIO-101827?style=for-the-badge&color=101827" alt="Portfolio"/>
-  </a>
-  <a href="https://linkedin.com/in/richardbmelath">
-    <img src="https://img.shields.io/badge/LINKEDIN-101827?style=for-the-badge&color=101827" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/richard-b-melath">
-    <img src="https://img.shields.io/badge/GITHUB-101827?style=for-the-badge&color=101827" alt="GitHub"/>
-  </a>
-  <a href="mailto:richardbiju318@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-101827?style=for-the-badge&color=101827" alt="Email"/>
-  </a>
+  <a href="https://richardbmelath.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-101827?style=for-the-badge&labelColor=101827&color=101827" /></a>
+  <a href="https://linkedin.com/in/richardbmelath"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-101827?style=for-the-badge&labelColor=101827&color=101827" /></a>
+  <a href="https://github.com/richard-b-melath"><img alt="GitHub" src="https://img.shields.io/badge/GITHUB-101827?style=for-the-badge&labelColor=101827&color=101827" /></a>
+  <a href="mailto:richardbiju318@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-101827?style=for-the-badge&labelColor=101827&color=101827" /></a>
 </p>
+
 
 <p align="center">
   <img

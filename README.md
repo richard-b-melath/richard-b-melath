@@ -16,6 +16,10 @@
   <a href="mailto:richardbiju318@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-101827?style=for-the-badge&labelColor=101827&color=101827" /></a>
 </p>
 
+<p align="center">
+  <b>Open to Werkstudent and part-time roles in Germany</b> &nbsp;·&nbsp; available alongside my M.Sc. in Trier
+</p>
+
 <img width="100%" height="2" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:080B12,50:22D3EE,100:080B12" />
 
 <!-- ============ ABOUT ============ -->
@@ -45,10 +49,18 @@ My interests sit where applied AI meets product engineering:
     <td>B.Tech Computer Science and Engineering (Artificial Intelligence)</td>
   </tr>
   <tr>
+    <td><b>Languages</b></td>
+    <td>Malayalam (native) &nbsp;|&nbsp; English (C1) &nbsp;|&nbsp; German (B1)</td>
+  </tr>
+  <tr>
     <td><b>Based in</b></td>
     <td>Trier, Germany</td>
   </tr>
 </table>
+
+<p align="center">
+  <sub>Currently building: TailorCV, a local-first resume builder for the German job market.</sub>
+</p>
 
 <!-- ============ TECH STACK ============ -->
 <h2 align="center">Technology Stack</h2>
@@ -87,54 +99,51 @@ My interests sit where applied AI meets product engineering:
   </tr>
 </table>
 
-<!-- ============ PRODUCT ENGINEERING ============ -->
-<h2 align="center">Product Engineering</h2>
-
-<p align="center">
-  <sub>Systems I have worked on or explored, and the kind of problems I like building for.</sub>
-</p>
+<!-- ============ SELECTED WORK ============ -->
+<h2 align="center">Selected Work</h2>
 
 <table align="center">
   <tr>
     <td width="50%" valign="top">
-      <b>DoctorAssist.ai</b><br/>
-      <sub>AI-powered hospital management and clinical workflow software.</sub>
+      <b><a href="https://github.com/richard-b-melath/TailorCV">TailorCV</a></b><br/>
+      <sub>Local-first desktop resume builder and application workspace for German and European hiring standards (Lebenslauf and Anschreiben). Python.</sub>
     </td>
     <td width="50%" valign="top">
-      <b>AI School Management Systems</b><br/>
-      <sub>AI-powered software for running schools.</sub>
+      <b><a href="https://github.com/richard-b-melath/Justice-League">Justice League</a></b><br/>
+      <sub>Multi-agent courtroom and defense strategy simulation for Indian law. Turns a case document into a structured case file and AI courtroom participants. TypeScript.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>RAG and Retrieval Pipelines</b><br/>
-      <sub>Intelligent retrieval pipelines for LLM applications.</sub>
+      <b><a href="https://github.com/richard-b-melath/ENVSHARE">EnvShare</a></b><br/>
+      <sub>Secure, local-first tool for sharing environment variables with developers and AI coding agents. TypeScript.</sub>
     </td>
     <td width="50%" valign="top">
-      <b>Multi-Agent Architectures</b><br/>
-      <sub>Exploring multi-agent and AI application architectures.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <b>SaaS and Product Concepts</b><br/>
-      <sub>Exploring and prototyping software product ideas.</sub>
+      <b>Waste Management AI Assistant</b><br/>
+      <sub>RAG-based assistant built for the Kerala Government's Harithamithram app (internship and final-year project). FastAPI, LLMs, retrieval. Private repo, walkthrough available on request.</sub>
     </td>
   </tr>
 </table>
 
-<br/>
+<!-- ============ EXPERIENCE ============ -->
+<h2 align="center">Experience</h2>
 
 <table align="center">
   <tr>
-    <!-- <td width="50%" valign="top">
-      <b>Wandfox</b><br/>
-      <sub>My independent brand for software products I am building.</sub>
-    </td> -->
-    <td width="50%" valign="top">
-      <b>Dotgen</b><br/>
-      <sub>A collaborative group venture</sub>
-    </td>
+    <td><b>03/2026 – 09/2026</b></td>
+    <td>AI / Software Developer (freelance), <b>DotGen.co</b></td>
+  </tr>
+  <tr>
+    <td><b>10/2025 – 02/2026</b></td>
+    <td>Software Developer, <b>DoctorAssist.ai</b> (Bangalore)</td>
+  </tr>
+  <tr>
+    <td><b>06/2025 – 10/2025</b></td>
+    <td>Intern, <b>Senscript Technologies</b> (Kochi)</td>
+  </tr>
+  <tr>
+    <td><b>08/2024 – 01/2025</b></td>
+    <td>Intern, <b>Information Kerala Mission</b></td>
   </tr>
 </table>
 
@@ -142,16 +151,8 @@ My interests sit where applied AI meets product engineering:
 <h2 align="center">GitHub Analytics</h2>
 
 <p align="center">
-  <img
-    width="98%"
-    alt="GitHub Contribution Streak"
-    src="https://streak-stats.demolab.com/?user=richard-b-melath&timezone=Europe%2FBerlin&hide_border=false&background=080B12&border=1E293B&stroke=1E293B&ring=22D3EE&fire=2563EB&currStreakNum=E5E7EB&sideNums=E5E7EB&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=94A3B8&border_radius=12"
-  />
+  <img width="98%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=richard-b-melath&timezone=Europe%2FBerlin&hide_border=false&background=080B12&border=1E293B&stroke=1E293B&ring=22D3EE&fire=2563EB&currStreakNum=E5E7EB&sideNums=E5E7EB&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=94A3B8&border_radius=12&v=2" />
 </p>
-
-<!-- <p align="center">
-  <img width="98%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=richard-b-melath&bg_color=080B12&color=22D3EE&line=2563EB&point=E5E7EB&area=true&area_color=2563EB&title_color=22D3EE&hide_border=true&radius=12" />
-</p> -->
 
 <!-- ============ FOOTER ============ -->
 <img width="100%" height="2" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:080B12,50:22D3EE,100:080B12" />

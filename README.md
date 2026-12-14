@@ -99,8 +99,8 @@ My interests sit where applied AI meets product engineering:
   </tr>
 </table>
 
-<!-- ============ SELECTED WORK ============ -->
-<h2 align="center">Selected Work</h2>
+<!-- ============ Featured Projects ============ -->
+<h2 align="center">Featured Projects</h2>
 
 <table align="center">
   <tr>
